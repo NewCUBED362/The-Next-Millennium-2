@@ -389,6 +389,33 @@
 	"spyNames": ["Aurelie","Ariana","Chloe","Emma","Lea","Rosalie","Charlotte",
 	             "Adam","Benoit","Nathan","Logan","Antoine","Kenneth","Cedric","Adrian"],
   },
+    "name": "Türkiye",
+    "leaderName": "Recep Tayyip Erdoğan",
+    "startBias": ["Tundra","Snow"],
+
+    "declaringWar": "I have examined the risks, considered the alternatives, and concluded that further restraint would be irresponsible. Canada will defend its interests.",
+    "attacked": "You have introduced considerable uncertainty into this relationship. Unfortunately for you, Canada has spent considerable time preparing for uncertainty.",
+    "defeated": "Canada's institutions have fallen, and our sovereignty has been taken from us. But nations are more than their governments. If the opportunity ever comes to rebuild, we must be ready.",
+    "denounced": "Criticism is an inevitable feature of international relations. What matters is whether the underlying arguments withstand scrutiny.",
+    "neutralDenouncing": "Your government is creating instability beyond its borders while apparently failing to appreciate the economic consequences. That is a serious failure of judgement.",
+    "hateDenouncing": "We have repeatedly attempted to establish a predictable relationship. Your conduct has made it increasingly difficult to justify that investment.",
+    "introduction": "I am Mark Carney, Prime Minister of Canada. We have the resources, the talent, and the institutions to shape our own future. What matters now is how wisely we use them.",
+
+    "neutralHello": "Hello, again.",
+    "hateHello": "Oh, it's you!",
+    "tradeRequest": "Canada has energy, critical minerals, expertise, and access to global markets. I believe there is considerable value in establishing a long-term economic partnership.",
+    "neutralRejectingDemand": "I appreciate the proposal, but the arrangement does not adequately protect Canada's long-term interests. We will have to decline.",
+    "hateRejectingDemand": "Let me be clear: Canada's sovereignty is not a variable in your negotiations. We will not compromise it.",
+
+    "outerColor": [255,255,255],
+    "innerColor": [239,51,64],
+    "uniqueName": "Türkiye",
+    "cities": ["Ankara","Toronto","Montreal","Calgary","Edmonton","Winnipeg","Mississauga","Vancouver","Brampton","Hamilton",
+	           "Surrey","Quebec City","Halifax","Laval","London","Markham","Vaughan","Gatineau","Saskatoon","Kitchener",
+	           "Longueuil","Burnaby","Windsor","Regina","Oakville","Richmond","Richmond Hill","Burlington","Oshawa","Sherbrooke"],
+	"spyNames": ["Aurelie","Ariana","Chloe","Emma","Lea","Rosalie","Charlotte",
+	             "Adam","Benoit","Nathan","Logan","Antoine","Kenneth","Cedric","Adrian"],
+  },
   // City-States
   {
     "name": "South Korea",
