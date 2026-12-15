@@ -409,7 +409,7 @@
     "outerColor": [202,20,20],
     "innerColor": [255,255,255],
     "uniqueName": "Türkiye",
-    "cities": ["Ankara","Toronto","Montreal","Calgary","Edmonton","Winnipeg","Mississauga","Vancouver","Brampton","Hamilton",
+    "cities": ["Ankara","Istanbul","İzmir","Bursa","Adana","Gaziantep","Konya","Antalya","Kayseri","Mersin",
 	           "Surrey","Quebec City","Halifax","Laval","London","Markham","Vaughan","Gatineau","Saskatoon","Kitchener",
 	           "Longueuil","Burnaby","Windsor","Regina","Oakville","Richmond","Richmond Hill","Burlington","Oshawa","Sherbrooke"],
 	"spyNames": ["Aurelie","Ariana","Chloe","Emma","Lea","Rosalie","Charlotte",
