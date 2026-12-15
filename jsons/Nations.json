@@ -412,8 +412,8 @@
     "cities": ["Ankara","Istanbul","İzmir","Bursa","Adana","Gaziantep","Konya","Antalya","Kayseri","Mersin",
 	           "Eskişehir","Diyarbakır","Samsun","Denizli","Şanlıurfa","Adapazarı","Malatya","Kahramanmaraş","Erzurum","Van",
 	           "Batman","Elazığ","İzmit","Manisa","Sivas","Gebze","Balıkesir","Tarsus","Kütahya","Trabzon"],
-	"spyNames": ["Aurelie","Ariana","Chloe","Emma","Lea","Rosalie","Charlotte",
-	             "Adam","Benoit","Nathan","Logan","Antoine","Kenneth","Cedric","Adrian"],
+	"spyNames": ["Zeynep","Elif","Defne","Eylül","Asya","Yağmur","Azra",
+	             "Yusuf","Mehmet","Mustafa","Logan","Antoine","Kenneth","Cedric","Adrian"],
   },
   // City-States
   {
