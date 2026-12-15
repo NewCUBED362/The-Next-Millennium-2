@@ -407,8 +407,8 @@
     "neutralRejectingDemand": "I appreciate the proposal, but the arrangement does not adequately protect Canada's long-term interests. We will have to decline.",
     "hateRejectingDemand": "Let me be clear: Canada's sovereignty is not a variable in your negotiations. We will not compromise it.",
 
-    "outerColor": [255,255,255],
-    "innerColor": [239,51,64],
+    "outerColor": [202,20,20],
+    "innerColor": [255,255,255],
     "uniqueName": "Türkiye",
     "cities": ["Ankara","Toronto","Montreal","Calgary","Edmonton","Winnipeg","Mississauga","Vancouver","Brampton","Hamilton",
 	           "Surrey","Quebec City","Halifax","Laval","London","Markham","Vaughan","Gatineau","Saskatoon","Kitchener",
