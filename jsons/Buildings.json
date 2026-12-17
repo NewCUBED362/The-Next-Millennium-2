@@ -26,8 +26,12 @@
 	},
 	{
 		"name": "Park",
-		"happiness": 2,
+		"happiness": 1,
 		"cost": 50,
+	},
+	{
+		"name": "Basketball Court",
+		"happiness": 2,
 	},
 	{
 		"name": "Logging Camp",
