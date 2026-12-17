@@ -55,6 +55,7 @@
     "movement": 2,
     "strength": 50,
     "requiredTech": "Land Forces V",
+    "uniques": ["Consumes [1] [Oil]"],
     "attackSound": "tankShot",
   },
   // Navy
