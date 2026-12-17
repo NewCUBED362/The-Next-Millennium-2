@@ -32,6 +32,7 @@
 	{
 		"name": "Basketball Court",
 		"happiness": 2,
+		"requiredTech": "Growth I",
 	},
 	{
 		"name": "Logging Camp",
@@ -81,6 +82,7 @@
 	{
 		"name": "Stadium",
 		"happiness": 4,
+		"requiredBuilding": "Basketball Court",
 		"requiredTech": "Growth V",
 	},
 	{
