@@ -44,7 +44,6 @@
 		"science": 2,
 		"requiredBuilding": "Library",
 		"requiredTech": "Research I",
-		"uniques": ["Can only be built <if [Build [Academy]] is constructed>"],
 	},
 	{
 	    "name": "Market",
@@ -67,14 +66,13 @@
 		"science": 5,
 		"requiredBuilding": "University",
 		"requiredTech": "Research VI",
-		"uniques": ["Consumes [1] [Power]","Can only be built <if [Build [Academy]] is constructed>"],
+		"uniques": ["Consumes [1] [Power]"],
 	},
 	{
 		"name": "University",
 		"science": 3,
 		"requiredBuilding": "Public School",
 		"requiredTech": "Research III",
-		"uniques": ["Can only be built <if [Build [Academy]] is constructed>"],
 	},
 	{
 		"name": "Stadium",
@@ -93,14 +91,12 @@
 		"happiness": 1,
 		"requiredBuilding": "Market",
 		"requiredTech": "Economics III",
-		"uniques": ["Can only be built <if [Build Customs house] is constructed>"],
 	},
 	{
 		"name": "Bank",
 		"gold": 3,
 		"requiredBuilding": "Market",
 		"requiredTech": "Economics III",
-		"uniques": ["Can only be built <if [Build Customs house] is constructed>"],
 		
 	},
 	{
@@ -115,7 +111,6 @@
 		"requiredBuilding": "Shopping Mall",
 		"requiredTech": "Economics VI",
 		"uniques": ["Consumes [1] [Power]",
-			        "Can only be built <if [Build Customs house] is constructed>",
 		            "[+20]% [Gold] [in this city]"],
 	},
 	{
