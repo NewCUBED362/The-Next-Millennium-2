@@ -134,12 +134,12 @@
     "startBias": ["Coast","Jungle"],
 
     "declaringWar": "",
-    "attacked": "",
-    "defeated": "",
-    "introduction": "",
-    "neutralHello": "Good day.",
-    "hateHello": "Well?",
-    "tradeRequest": "",
+    "attacked": "How dare you! Really insignificant as well!",
+    "defeated": "Unfortunate.",
+    "introduction": "Welcome, I am Prabowo Subianto of Indonesia. Why are you here?",
+    "neutralHello": "Greetings!",
+    "hateHello": "Speak up!",
+    "tradeRequest": "What if we make a deal, you and me?",
 
     "outerColor": [120,0,0],
     "innerColor": [0,192,154],
