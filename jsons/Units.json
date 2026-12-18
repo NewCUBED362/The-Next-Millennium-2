@@ -62,7 +62,7 @@
   {
     "name": "Destroyer",
     "unitType": "Naval",
-    "cost": 150,
+    "cost": 250,
     "movement": 5,
     "strength": 50,
     "rangedStrength": 50,
@@ -75,7 +75,7 @@
   {
     "name": "Frigate",
     "unitType": "Naval",
-    "cost": 130,
+    "cost": 230,
     "movement": 6,
     "strength": 40,
     "rangedStrength": 40,
@@ -86,7 +86,7 @@
   {
     "name": "Battleship",
     "unitType": "Naval",
-    "cost": 190,
+    "cost": 290,
     "movement": 4,
     "strength": 65,
     "rangedStrength": 65,
