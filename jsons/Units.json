@@ -53,7 +53,7 @@
     "unitType": "Heavy Armor",
     "cost": 220,
     "movement": 2,
-    "strength": 50,
+    "strength": 65,
     "requiredTech": "Land Forces V",
     "uniques": ["Consumes [1] [Oil]"],
     "attackSound": "tankShot",
