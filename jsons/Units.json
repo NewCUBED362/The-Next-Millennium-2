@@ -2,7 +2,7 @@
   {
     "name": "Infantry",
     "unitType": "Rifles",
-    "cost": 25,
+    "cost": 45,
     "movement": 2,
     "strength": 30,
     "attackSound": "shot",
@@ -10,7 +10,7 @@
   {
     "name": "Settler",
     "unitType": "Civilian",
-    "cost": 60,
+    "cost": 90,
     "movement": 2,
     "hurryCostModifier": 20,
     "uniques": ["Founds a new city <by consuming this unit>",
@@ -28,7 +28,7 @@
   {
     "name": "Machine Gun",
     "unitType": "Ranged Rifles",
-    "cost": 45,
+    "cost": 65,
     "movement": 2,
     "strength": 28,
     "rangedStrength": 35,
@@ -39,7 +39,7 @@
   {
     "name": "Artillery",
     "unitType": "Siege",
-    "cost": 60,
+    "cost": 90,
     "movement": 2,
     "strength": 23,
     "rangedStrength": 30,
@@ -51,7 +51,7 @@
   {
     "name": "Main Battle Tank",
     "unitType": "Heavy Armor",
-    "cost": 120,
+    "cost": 220,
     "movement": 2,
     "strength": 50,
     "requiredTech": "Land Forces V",
