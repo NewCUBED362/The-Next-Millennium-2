@@ -13,13 +13,13 @@
     "leaderName": "Donald Trump",
     "startBias": ["Grassland","Hill"],
 
-    "declaringWar": "",
-    "attacked": "",
-    "defeated": "",
-    "introduction": "",
+    "declaringWar": "We have no choice, war it must be.",
+    "attacked": "Very well, war it must be.",
+    "defeated": "Yes, we may have been utterly defeated. But I will be back to make America great again.",
+    "introduction": "Welcome, welcome, I am Donald Trump. The greatest president of the United States. Very great indeed.",
     "neutralHello": "Good day.",
     "hateHello": "Well?",
-    "tradeRequest": "",
+    "tradeRequest": "Let's have a deal, a great deal, a big deal.",
 
     "outerColor": [0,32,91],
     "innerColor": [255,255,255],
