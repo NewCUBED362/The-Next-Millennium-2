@@ -14,7 +14,7 @@
     "startBias": ["Grassland","Hill"],
 
     "declaringWar": "We have no choice, war it must be.",
-    "attacked": "Very well, war it must be.",
+    "attacked": "Very well, this shall not be forgotten.",
     "defeated": "Yes, we may have been utterly defeated. But I will be back to make America great again.",
     "introduction": "Welcome, welcome, I am Donald Trump. The greatest president of the United States. Very great indeed.",
     "neutralHello": "Good day.",
@@ -203,8 +203,8 @@
     "startBias": ["River"],
 
     "declaringWar": "You're disturbing us, prepare for war.",
-    "attacked": "",
-    "defeated": "",
+    "attacked": "Very well, this shall not be forgotten.",
+    "defeated": "You fiend! History shall remember this!",
     "introduction": "Bonjour, friend. I am Emmanuel Macron of France. May I invite you to visit our great Eiffel Tower?",
     "neutralHello": "Hello.",
     "hateHello": "It's you.",
