@@ -202,13 +202,13 @@
     "leaderName": "Emmanuel Macron",
     "startBias": ["River"],
 
-    "declaringWar": "",
+    "declaringWar": "You're disturbing us, prepare for war.",
     "attacked": "",
     "defeated": "",
-    "introduction": "",
-    "neutralHello": "Good day.",
-    "hateHello": "Well?",
-    "tradeRequest": "",
+    "introduction": "Bonjour, friend. I am Emmanuel Macron of France. May I invite you to visit our great Eiffel Tower?",
+    "neutralHello": "Hello.",
+    "hateHello": "It's you.",
+    "tradeRequest": "France offers you this exceptional proposition.",
 
     "outerColor": [0,0,145],
     "innerColor": [234,225,157],
