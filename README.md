@@ -3,6 +3,3 @@ The Year is 1992. The Soviet Union, with the cold war is over. Now as the world 
 
 # Inspired by...
 Inspired by the "Millennium Dawn" HOI4 Mod, and Rise of Nations from Roblox.
-
-# AI Disclosure
-All nation dialogue lines were created with AI.
