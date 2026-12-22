@@ -1,257 +1,285 @@
 
 game.png
-size: 1024, 512
+size: 2048, 512
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
+BuildingIcons/Art Gallery
+  rotate: false
+  xy: 4, 376
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+BuildingIcons/Basketball Court
+  rotate: false
+  xy: 4, 104
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
 BuildingIcons/Coal Power Plant
   rotate: false
-  xy: 140, 220
+  xy: 276, 240
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+BuildingIcons/Oil Power Plant
+  rotate: false
+  xy: 684, 240
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 BuildingIcons/Park
   rotate: false
-  xy: 548, 220
+  xy: 820, 376
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 BuildingIcons/Shopping Mall
   rotate: false
-  xy: 548, 84
+  xy: 820, 240
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 BuildingIcons/Water Purification Plant
   rotate: false
-  xy: 820, 220
+  xy: 1092, 376
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+NationIcons/Australia
+  rotate: false
+  xy: 4, 240
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/Brazil
   rotate: false
-  xy: 4, 220
+  xy: 140, 240
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/Canada
   rotate: false
-  xy: 140, 356
+  xy: 276, 376
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/China
   rotate: false
-  xy: 4, 84
+  xy: 140, 104
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/France
   rotate: false
-  xy: 140, 84
+  xy: 276, 104
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/Germany
   rotate: false
-  xy: 276, 220
+  xy: 412, 240
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/Indonesia
   rotate: false
-  xy: 412, 356
+  xy: 548, 376
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/Iran
   rotate: false
-  xy: 412, 220
+  xy: 548, 240
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/Italy
   rotate: false
-  xy: 548, 356
+  xy: 684, 376
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/Japan
   rotate: false
-  xy: 412, 84
+  xy: 548, 104
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/Russian Federation
   rotate: false
-  xy: 684, 356
+  xy: 684, 104
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/Türkiye
   rotate: false
-  xy: 684, 220
+  xy: 956, 376
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/United Kingdom
   rotate: false
-  xy: 820, 356
+  xy: 820, 104
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 NationIcons/United States
   rotate: false
-  xy: 684, 84
+  xy: 956, 240
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 ResourceIcons/Power
   rotate: false
-  xy: 956, 211
+  xy: 1300, 440
   size: 64, 64
   orig: 64, 64
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/City center-21st Century
   rotate: false
-  xy: 4, 4
+  xy: 1228, 387
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/City center-Future era
   rotate: false
-  xy: 44, 42
+  xy: 148, 62
   size: 32, 34
   orig: 32, 34
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Advanced Infantry
   rotate: false
-  xy: 4, 48
+  xy: 4, 4
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Basic Infantry
   rotate: false
-  xy: 4, 48
+  xy: 4, 4
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Cybernetic Infantry
   rotate: false
-  xy: 4, 48
+  xy: 4, 4
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Infantry
   rotate: false
-  xy: 4, 48
+  xy: 4, 4
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Main Battle Tank
   rotate: false
-  xy: 84, 48
+  xy: 1372, 476
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/City center-21st Century
   rotate: false
-  xy: 956, 347
+  xy: 1228, 431
   size: 64, 73
   orig: 64, 73
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Advanced Infantry
   rotate: false
-  xy: 956, 428
+  xy: 4, 40
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Basic Infantry
   rotate: false
-  xy: 956, 428
+  xy: 4, 40
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Cybernetic Infantry
   rotate: false
-  xy: 956, 428
+  xy: 4, 40
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Infantry
   rotate: false
-  xy: 956, 428
+  xy: 4, 40
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Main Battle Tank
   rotate: false
-  xy: 956, 283
+  xy: 76, 40
   size: 64, 56
   orig: 64, 56
   offset: 0, 0
   index: -1
 UnitIcons/Basic Infantry
   rotate: false
-  xy: 4, 356
+  xy: 140, 376
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Cybernetic Infantry
   rotate: false
-  xy: 276, 356
+  xy: 412, 376
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Frigate
   rotate: false
-  xy: 820, 112
+  xy: 956, 132
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Infantry
   rotate: false
-  xy: 276, 84
+  xy: 412, 104
   size: 128, 128
   orig: 128, 128
   offset: 0, 0
   index: -1
 UnitIcons/Main Battle Tank
   rotate: false
-  xy: 820, 4
+  xy: 1092, 268
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
