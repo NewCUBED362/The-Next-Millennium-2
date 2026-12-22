@@ -10,8 +10,7 @@
 		"cityStrength": 2.5,
 		"cost": 0,
 		"uniques": ["Indicates the capital city",
-		            "Provides [3] [Power]",
-		            "Provides [3] [Budget]"],
+		            "Provides [3] [Power]"],
 	},
 	{
 		"name": "Library",
