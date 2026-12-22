@@ -341,20 +341,21 @@
 	"spyNames": ["Zeynep","Elif","Defne","Eylül","Asya","Yağmur","Azra",
 	             "Yusuf","Mehmet","Mustafa","Ömer","Kerem","Emir","Eymen","Burak"],
   },
+  {
     "name": "Australia",
     "leaderName": "Anthony Albanese",
 
-    "declaringWar": "You leave us no choice. War it must be.",
-    "attacked": "Very well, this shall not be forgotten.",
-    "defeated": "Australia has been destroyed. These are dark times indeed...",
-    "introduction": "Welcome, I am Anthony Albanese of Australia.",
-    "neutralHello": "Hello",
+    "declaringWar": "After thorough deliberation, Australia finds itself at a crossroads. Prepare yourself, war is upon us.",
+    "attacked": "We will mobilize every means of resistance to stop this transgression against our nation!",
+    "defeated": "The principles for which we have fought will survive longer than any nation you could ever build.",
+    "introduction": "Anthony Albanese, I speak for the people of Australia as their Prime Minister.",
+    "neutralHello": "G'day mate.",
     "hateHello": "What do you want?",
     "tradeRequest": "Is the following trade of interest to you?",
 
 
-    "outerColor": [202,20,20],
-    "innerColor": [255,255,255],
+    "outerColor": [21,108,49],
+    "innerColor": [270,41,49],
     "uniqueName": "Australia",
     "cities": ["Canberra","Istanbul","İzmir","Bursa","Adana","Gaziantep","Konya","Antalya","Kayseri","Mersin",
 	           "Eskişehir","Diyarbakır","Samsun","Denizli","Şanlıurfa","Adapazarı","Malatya","Kahramanmaraş","Erzurum","Van",
