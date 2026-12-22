@@ -341,6 +341,27 @@
 	"spyNames": ["Zeynep","Elif","Defne","Eylül","Asya","Yağmur","Azra",
 	             "Yusuf","Mehmet","Mustafa","Ömer","Kerem","Emir","Eymen","Burak"],
   },
+    "name": "Australia",
+    "leaderName": "Anthony Albanese",
+
+    "declaringWar": "You leave us no choice. War it must be.",
+    "attacked": "Very well, this shall not be forgotten.",
+    "defeated": "Australia has been destroyed. These are dark times indeed...",
+    "introduction": "Welcome, I am Anthony Albanese of Australia.",
+    "neutralHello": "Hello",
+    "hateHello": "What do you want?",
+    "tradeRequest": "Is the following trade of interest to you?",
+
+
+    "outerColor": [202,20,20],
+    "innerColor": [255,255,255],
+    "uniqueName": "Australia",
+    "cities": ["Canberra","Istanbul","İzmir","Bursa","Adana","Gaziantep","Konya","Antalya","Kayseri","Mersin",
+	           "Eskişehir","Diyarbakır","Samsun","Denizli","Şanlıurfa","Adapazarı","Malatya","Kahramanmaraş","Erzurum","Van",
+	           "Batman","Elazığ","İzmit","Manisa","Sivas","Gebze","Balıkesir","Tarsus","Kütahya","Trabzon"],
+	"spyNames": ["Zeynep","Elif","Defne","Eylül","Asya","Yağmur","Azra",
+	             "Yusuf","Mehmet","Mustafa","Ömer","Kerem","Emir","Eymen","Burak"],
+  },
   // City-States
   {
     "name": "South Korea",
