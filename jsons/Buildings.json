@@ -57,7 +57,7 @@
 	{
 		"name": "Garden",
 		"food": 1,
-		"happiness": 3,
+		"happiness": 1,
 		"requiredTech": "Growth II",
 	},
 	{
@@ -77,12 +77,14 @@
 		"science": 3,
 		"requiredBuilding": "Public School",
 		"requiredTech": "Research III",
+		"uniques": ["Consumes [1] [Power]"],
 	},
 	{
 		"name": "Stadium",
 		"happiness": 4,
 		"requiredBuilding": "Basketball Court",
 		"requiredTech": "Growth V",
+		"uniques": ["Consumes [1] [Power]"],
 	},
 	{
 		"name": "Water Purification Plant",
@@ -96,26 +98,28 @@
 		"happiness": 1,
 		"requiredBuilding": "Market",
 		"requiredTech": "Economics III",
+		"uniques": ["Consumes [1] [Power]"],
 	},
 	{
 		"name": "Bank",
 		"gold": 3,
 		"requiredBuilding": "Market",
 		"requiredTech": "Economics III",
+		"uniques": ["Consumes [1] [Power]"],
 		
 	},
 	{
 		"name": "Coal Power Plant",
 		"production": 3,
 		"requiredTech": "Economics III",
-		"uniques": ["Provides [2] [Power]",
+		"uniques": ["Provides [4] [Power]",
 		            "Consumes [2] [Coal]"],
 	},
 	{
 		"name": "Megacorporation HQ",
 		"requiredBuilding": "Shopping Mall",
 		"requiredTech": "Economics VI",
-		"uniques": ["Consumes [1] [Power]",
+		"uniques": ["Consumes [2] [Power]",
 		            "[+20]% [Gold] [in this city]"],
 	},
 	{
@@ -136,6 +140,7 @@
 		"culture": 4,
 	    "requiredBuilding": "Broadcast Tower",
 		"requiredTech": "Culture IV",
+		"uniques": ["Consumes [1] [Power]"],
 	},
 	{
 		"name": "Broadcast Tower",
