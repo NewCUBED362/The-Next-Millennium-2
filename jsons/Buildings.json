@@ -116,6 +116,13 @@
 		            "Consumes [2] [Coal]"],
 	},
 	{
+		"name": "Oil Power Plant",
+		"production": 5,
+		"requiredTech": "Economics III",
+		"uniques": ["Provides [6] [Power]",
+		            "Consumes [2] [Oil]"],
+	},
+	{
 		"name": "Megacorporation HQ",
 		"requiredBuilding": "Shopping Mall",
 		"requiredTech": "Economics VI",
