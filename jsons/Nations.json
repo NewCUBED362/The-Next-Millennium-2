@@ -357,7 +357,7 @@
     "outerColor": [21,108,49],
     "innerColor": [247,214,1],
     "uniqueName": "Advance Australia Fair",
-    "cities": ["Canberra","Istanbul","İzmir","Bursa","Adana","Gaziantep","Konya","Antalya","Kayseri","Mersin",
+    "cities": ["Canberra","Melbourne","Sydney","Brisbane","Perth","Adelaide","Gold Coast","Newcastle","Sunshine Coast","Central Coast",
 	           "Eskişehir","Diyarbakır","Samsun","Denizli","Şanlıurfa","Adapazarı","Malatya","Kahramanmaraş","Erzurum","Van",
 	           "Batman","Elazığ","İzmit","Manisa","Sivas","Gebze","Balıkesir","Tarsus","Kütahya","Trabzon"],
 	"spyNames": ["Zeynep","Elif","Defne","Eylül","Asya","Yağmur","Azra",
